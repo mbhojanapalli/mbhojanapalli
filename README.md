@@ -1,22 +1,25 @@
-# Hi, I'm Harsha 👋
+# Hi, I’m Harsha 👋
 
-Technical Product Manager obsessed with velocity, clarity, and outcomes.
+I’m a Technical Product Manager focused on turning ambiguous problems into scalable solutions that deliver measurable business outcomes.
 
-I turn ambiguous problems into shipped solutions with measurable ROI.
+## Achievements
 
-Selected Wins:
-• Automated reporting workflows → 60% reduction in manual effort  
-• Increased stakeholder decision speed by 40% through data visibility  
-• Delivered high-value internal initiatives with measurable cost impact  
-• Led performance validation & load testing to ensure production readiness  
+- Automated reporting workflows, reducing manual effort by 60%
+- Improved stakeholder decision-making speed by 40% through greater data visibility
+- Delivered high-impact internal initiatives with measurable cost savings
+- Led performance validation and load testing to ensure production readiness
 
-I believe great products scale when:
-Speed × Alignment × Metrics × Technical Depth = Execution Excellence
+## My Product Philosophy
 
-On this GitHub:
-• Product experiments  
-• Portfolio builds  
-• Technical explorations  
-• Structured documentation frameworks  
+Great products scale through a combination of speed, alignment, measurable outcomes, and technical depth.
 
-Building for global scale.
+**Speed × Alignment × Metrics × Technical Depth = Execution Excellence**
+
+## What You’ll Find Here
+
+- Product experiments
+- Portfolio projects
+- Technical explorations
+- Structured documentation frameworks
+
+Building products for global scale.
