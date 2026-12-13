@@ -39,24 +39,28 @@
 
 ## GitHub activity
 
-![2026 monthly contributions and activity mix across my public and private repositories](assets/activity.svg)
+![2026 product dashboard with monthly contributions, workflow health and language distribution](assets/activity.svg)
+
+**1,752 commits and 17 pull requests** across nine active months in 2026.
 
 The wave counts my default-branch commits, pull requests, submitted reviews and issues in repositories I own. GitHub’s contribution calendar uses different rules.
 
-**1,757 personal commits** across **25 repositories** · Snapshot from 13 December 2026
+**1,758 personal commits** across **25 repositories** · Snapshot from 13 December 2026
 
 | Activity | Public | Private | Total |
 |---|---:|---:|---:|
-| My commits | 18 | 1,739 | **1,757** |
-| My commits in 2026 | 15 | 1,736 | **1,751** |
-| All contributors’ commits | 22 | 2,963 | **2,985** |
+| My commits | 19 | 1,739 | **1,758** |
+| My commits in 2026 | 16 | 1,736 | **1,752** |
+| All contributors’ commits | 23 | 2,963 | **2,986** |
 | Repositories | 9 | 16 | **25** |
 | Pull requests | 0 | 17 | **17** |
 | Actions workflows | 0 | 30 | **30** |
-| Available workflow runs | 0 | 2,644 | **2,644** |
+| Available workflow runs | 0 | 2,646 | **2,646** |
 
 <details>
 <summary>How I count activity</summary>
+
+Success rate uses passed and failed runs. Duration measures the latest 20 of those runs from start to final job completion. Language shares use GitHub’s byte counts across public and private repositories.
 
 I count commits on the default branch of each repository I own. Personal totals use GitHub author attribution. Shared history can appear in multiple repositories. Pull requests include all states. Workflow runs include those GitHub retained at the time of the snapshot.
 
