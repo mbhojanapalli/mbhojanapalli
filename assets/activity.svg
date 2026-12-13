@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="584" viewBox="0 0 960 584" font-family="DejaVu Sans,sans-serif" fill="#f4f6ff">
+<defs><linearGradient id="wave"><stop stop-color="#ac86ff"/><stop offset="1" stop-color="#4af2de"/></linearGradient><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#7a82ff" stop-opacity=".6"/><stop offset="1" stop-color="#785aff" stop-opacity=".05"/></linearGradient></defs>
+<rect width="960" height="584" rx="20" fill="#101326"/>
+<text x="36" y="40" fill="#80e9dc" text-anchor="start" font-size="16">2026   /   CONTRIBUTIONS</text>
+<text x="36" y="87" fill="white" text-anchor="start" font-size="34">1,768 contributions</text>
+<text x="922" y="45" fill="white" text-anchor="end" font-size="18">Public + private</text>
+<text x="922" y="76" fill="#bbc5dd" text-anchor="end" font-size="16">Through 13 Dec 2026</text>
+<path d="M36 138H924" stroke="#2a304c"/>
+<path d="M36 190H924" stroke="#2a304c"/>
+<path d="M36 242H924" stroke="#2a304c"/>
+<path d="M36 294H924" stroke="#2a304c"/>
+<path d="M36 352H924" stroke="#2a304c"/>
+<text x="51" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Jan</text>
+<text x="51" y="277" fill="#ffffff" text-anchor="middle" font-size="17">0</text>
+<text x="129" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Feb</text>
+<text x="129" y="276" fill="#ffffff" text-anchor="middle" font-size="17">6</text>
+<text x="207" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Mar</text>
+<text x="207" y="276" fill="#ffffff" text-anchor="middle" font-size="17">6</text>
+<text x="285" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Apr</text>
+<text x="285" y="277" fill="#ffffff" text-anchor="middle" font-size="17">0</text>
+<text x="363" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">May</text>
+<text x="363" y="277" fill="#ffffff" text-anchor="middle" font-size="17">0</text>
+<text x="441" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Jun</text>
+<text x="441" y="274" fill="#ffffff" text-anchor="middle" font-size="17">11</text>
+<text x="519" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Jul</text>
+<text x="519" y="198" fill="#ffffff" text-anchor="middle" font-size="17">331</text>
+<text x="597" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Aug</text>
+<text x="597" y="121" fill="#ffffff" text-anchor="middle" font-size="17">654</text>
+<text x="675" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Sep</text>
+<text x="675" y="211" fill="#ffffff" text-anchor="middle" font-size="17">278</text>
+<text x="753" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Oct</text>
+<text x="753" y="220" fill="#ffffff" text-anchor="middle" font-size="17">239</text>
+<text x="831" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Nov</text>
+<text x="831" y="234" fill="#ffffff" text-anchor="middle" font-size="17">181</text>
+<text x="909" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Dec</text>
+<text x="909" y="262" fill="#ffffff" text-anchor="middle" font-size="17">62</text>
+<path d="M51 294C90 294 90 293 129 293C168 293 168 293 207 293C246 293 246 294 285 294C324 294 324 294 363 294C402 294 402 291 441 291C480 291 480 215 519 215C558 215 558 138 597 138C636 138 636 228 675 228C714 228 714 237 753 237C792 237 792 251 831 251C870 251 870 279 909 279V294H51Z" fill="url(#fill)"/>
+<path d="M51 294C90 294 90 293 129 293C168 293 168 293 207 293C246 293 246 294 285 294C324 294 324 294 363 294C402 294 402 291 441 291C480 291 480 215 519 215C558 215 558 138 597 138C636 138 636 228 675 228C714 228 714 237 753 237C792 237 792 251 831 251C870 251 870 279 909 279" stroke="url(#wave)" stroke-width="4" fill="none"/>
+<circle cx="51" cy="294" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="129" cy="293" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="207" cy="293" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="285" cy="294" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="363" cy="294" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="441" cy="291" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="519" cy="215" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="597" cy="138" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="675" cy="228" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="753" cy="237" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="831" cy="251" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="909" cy="279" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<path d="M240 448l20 20 -20 20 -20 -20Z" fill="none" stroke="#414967"/>
+<path d="M240 428l40 40 -40 40 -40 -40Z" fill="none" stroke="#414967"/>
+<path d="M240 408l60 60 -60 60 -60 -60Z" fill="none" stroke="#414967"/>
+<path d="M240 388l80 80 -80 80 -80 -80Z" fill="none" stroke="#414967"/>
+<path d="M160 468H320M240 388V548" stroke="#6f7999"/>
+<polygon points="160.76923076923077,468.0 240.0,468.0 240.0,468.0 240.0,468.7692307692308" stroke="#5ae6c7" stroke-width="4" fill="#5ae6c7"/>
+<circle cx="160.76923076923077" cy="468.0" r="5" fill="white"/>
+<circle cx="240.0" cy="468.0" r="5" fill="white"/>
+<circle cx="240.0" cy="468.0" r="5" fill="white"/>
+<circle cx="240.0" cy="468.7692307692308" r="5" fill="white"/>
+<text x="93" y="473" fill="#c0c9e3" text-anchor="middle" font-size="16">Commits</text>
+<text x="505" y="405" fill="white" text-anchor="start" font-size="18">Commits</text>
+<text x="760" y="405" fill="white" text-anchor="end" font-size="18">1,751</text>
+<text x="910" y="405" fill="#80e9dc" text-anchor="end" font-size="18">99.0%</text>
+<text x="240" y="381" fill="#c0c9e3" text-anchor="middle" font-size="16">Reviews</text>
+<text x="505" y="449" fill="white" text-anchor="start" font-size="18">Reviews</text>
+<text x="760" y="449" fill="white" text-anchor="end" font-size="18">0</text>
+<text x="910" y="449" fill="#80e9dc" text-anchor="end" font-size="18">0.0%</text>
+<text x="374" y="473" fill="#c0c9e3" text-anchor="middle" font-size="16">Issues</text>
+<text x="505" y="493" fill="white" text-anchor="start" font-size="18">Issues</text>
+<text x="760" y="493" fill="white" text-anchor="end" font-size="18">0</text>
+<text x="910" y="493" fill="#80e9dc" text-anchor="end" font-size="18">0.0%</text>
+<text x="240" y="572" fill="#c0c9e3" text-anchor="middle" font-size="16">Pull requests</text>
+<text x="505" y="537" fill="white" text-anchor="start" font-size="18">Pull requests</text>
+<text x="760" y="537" fill="white" text-anchor="end" font-size="18">17</text>
+<text x="910" y="537" fill="#80e9dc" text-anchor="end" font-size="18">1.0%</text></svg>

@@ -39,13 +39,17 @@
 
 ## GitHub activity
 
-**1,755 personal commits** across **25 repositories** · Snapshot from 13 December 2026
+![2026 monthly contributions and activity mix across my public and private repositories](assets/activity.svg)
+
+The wave counts my default-branch commits, pull requests, submitted reviews and issues in repositories I own. GitHub’s contribution calendar uses different rules.
+
+**1,757 personal commits** across **25 repositories** · Snapshot from 13 December 2026
 
 | Activity | Public | Private | Total |
 |---|---:|---:|---:|
-| My commits | 16 | 1,739 | **1,755** |
-| My commits in 2026 | 13 | 1,736 | **1,749** |
-| All contributors’ commits | 20 | 2,963 | **2,983** |
+| My commits | 18 | 1,739 | **1,757** |
+| My commits in 2026 | 15 | 1,736 | **1,751** |
+| All contributors’ commits | 22 | 2,963 | **2,985** |
 | Repositories | 9 | 16 | **25** |
 | Pull requests | 0 | 17 | **17** |
 | Actions workflows | 0 | 30 | **30** |
