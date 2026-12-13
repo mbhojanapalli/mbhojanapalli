@@ -2,6 +2,12 @@
 
 ### I build tools that cut manual work and help people decide what to do next.
 
+## Product builder dashboard
+
+![2026 product dashboard with monthly contributions, workflow health and language distribution](assets/dashboard-704f63d2.svg)
+
+**1,752 commits and 17 pull requests** across nine active months in 2026.
+
 <table>
 <tr>
 <td width="50%"><h2>60%</h2>less manual effort after automating reports</td>
@@ -37,11 +43,8 @@
 
 </details>
 
-## GitHub activity
-
-![2026 product dashboard with monthly contributions, workflow health and language distribution](assets/activity.svg)
-
-**1,752 commits and 17 pull requests** across nine active months in 2026.
+<details>
+<summary>Activity totals and methodology</summary>
 
 The wave counts my default-branch commits, pull requests, submitted reviews and issues in repositories I own. GitHub’s contribution calendar uses different rules.
 
@@ -57,8 +60,7 @@ The wave counts my default-branch commits, pull requests, submitted reviews and 
 | Actions workflows | 0 | 30 | **30** |
 | Available workflow runs | 0 | 2,646 | **2,646** |
 
-<details>
-<summary>How I count activity</summary>
+
 
 Success rate uses passed and failed runs. Duration measures the latest 20 of those runs from start to final job completion. Language shares use GitHub’s byte counts across public and private repositories.
 
@@ -66,4 +68,4 @@ I count commits on the default branch of each repository I own. Personal totals 
 
 </details>
 
-[Browse public repositories](https://github.com/mbhojanapalli?tab=repositories) · [Download the interactive portfolio (HTML)](https://github.com/mbhojanapalli/mbhojanapalli/raw/refs/heads/main/docs/index.html)
+[Browse public repositories](https://github.com/mbhojanapalli?tab=repositories) · [Download the interactive portfolio (HTML)](https://github.com/mbhojanapalli/mbhojanapalli/raw/refs/heads/main/docs/index.html?v=704f63d2)
