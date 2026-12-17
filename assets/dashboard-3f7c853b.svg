@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="944" viewBox="0 0 960 944" font-family="DejaVu Sans,sans-serif" fill="#f4f6ff">
+<defs><linearGradient id="wave"><stop stop-color="#ac86ff"/><stop offset="1" stop-color="#4af2de"/></linearGradient><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#7a82ff" stop-opacity=".6"/><stop offset="1" stop-color="#785aff" stop-opacity=".05"/></linearGradient></defs>
+<rect width="960" height="944" rx="20" fill="#101326"/>
+<text x="32" y="41" fill="#70ead6" font-size="17" text-anchor="start">PRODUCT BUILDER   /   2026</text>
+<text x="926" y="41" fill="#bac3df" font-size="16" text-anchor="end">Public + private   ·   17 Dec 2026</text>
+<rect x="30" y="64" width="215" height="98" rx="13" fill="#1c2240"/>
+<text x="47" y="111" fill="white" font-size="35" text-anchor="start">1,810</text>
+<text x="47" y="142" fill="#bac3df" font-size="17" text-anchor="start">2026 contributions</text>
+<rect x="258" y="64" width="215" height="98" rx="13" fill="#1c2240"/>
+<text x="275" y="111" fill="white" font-size="35" text-anchor="start">27</text>
+<text x="275" y="142" fill="#bac3df" font-size="17" text-anchor="start">Repositories</text>
+<rect x="486" y="64" width="215" height="98" rx="13" fill="#1c2240"/>
+<text x="503" y="111" fill="white" font-size="35" text-anchor="start">29</text>
+<text x="503" y="142" fill="#bac3df" font-size="17" text-anchor="start">Workflows</text>
+<rect x="714" y="64" width="215" height="98" rx="13" fill="#1c2240"/>
+<text x="731" y="111" fill="white" font-size="35" text-anchor="start">2,686</text>
+<text x="731" y="142" fill="#bac3df" font-size="17" text-anchor="start">Retained runs</text>
+<text x="34" y="207" fill="white" font-size="23" text-anchor="start">Monthly contributions</text>
+<text x="925" y="207" fill="#70ead6" font-size="17" text-anchor="end">9 active months   ·   August peak  654</text>
+<g transform="translate(0 120)">
+<path d="M36 138H924" stroke="#2a304c"/>
+<path d="M36 190H924" stroke="#2a304c"/>
+<path d="M36 242H924" stroke="#2a304c"/>
+<path d="M36 294H924" stroke="#2a304c"/>
+<path d="M36 352H924" stroke="#2a304c"/>
+<text x="51" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Jan</text>
+<text x="51" y="277" fill="#ffffff" text-anchor="middle" font-size="17">0</text>
+<text x="129" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Feb</text>
+<text x="129" y="276" fill="#ffffff" text-anchor="middle" font-size="17">6</text>
+<text x="207" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Mar</text>
+<text x="207" y="276" fill="#ffffff" text-anchor="middle" font-size="17">6</text>
+<text x="285" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Apr</text>
+<text x="285" y="277" fill="#ffffff" text-anchor="middle" font-size="17">0</text>
+<text x="363" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">May</text>
+<text x="363" y="277" fill="#ffffff" text-anchor="middle" font-size="17">0</text>
+<text x="441" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Jun</text>
+<text x="441" y="274" fill="#ffffff" text-anchor="middle" font-size="17">11</text>
+<text x="519" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Jul</text>
+<text x="519" y="198" fill="#ffffff" text-anchor="middle" font-size="17">331</text>
+<text x="597" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Aug</text>
+<text x="597" y="121" fill="#ffffff" text-anchor="middle" font-size="17">654</text>
+<text x="675" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Sep</text>
+<text x="675" y="211" fill="#ffffff" text-anchor="middle" font-size="17">278</text>
+<text x="753" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Oct</text>
+<text x="753" y="220" fill="#ffffff" text-anchor="middle" font-size="17">239</text>
+<text x="831" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Nov</text>
+<text x="831" y="234" fill="#ffffff" text-anchor="middle" font-size="17">181</text>
+<text x="909" y="328" fill="#c0c9e3" text-anchor="middle" font-size="16">Dec</text>
+<text x="909" y="252" fill="#ffffff" text-anchor="middle" font-size="17">104</text>
+<path d="M51 294C90 294 90 293 129 293C168 293 168 293 207 293C246 293 246 294 285 294C324 294 324 294 363 294C402 294 402 291 441 291C480 291 480 215 519 215C558 215 558 138 597 138C636 138 636 228 675 228C714 228 714 237 753 237C792 237 792 251 831 251C870 251 870 269 909 269V294H51Z" fill="url(#fill)"/>
+<path d="M51 294C90 294 90 293 129 293C168 293 168 293 207 293C246 293 246 294 285 294C324 294 324 294 363 294C402 294 402 291 441 291C480 291 480 215 519 215C558 215 558 138 597 138C636 138 636 228 675 228C714 228 714 237 753 237C792 237 792 251 831 251C870 251 870 269 909 269" stroke="url(#wave)" stroke-width="4" fill="none"/>
+<circle cx="51" cy="294" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="129" cy="293" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="207" cy="293" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="285" cy="294" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="363" cy="294" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="441" cy="291" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="519" cy="215" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="597" cy="138" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="675" cy="228" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="753" cy="237" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="831" cy="251" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="909" cy="269" r="5" fill="#101326" stroke="#98eaff" stroke-width="3"/>
+<circle cx="597" cy="138" r="10" fill="none" stroke="#70ead6"/></g>
+<text x="34" y="517" fill="white" font-size="23" text-anchor="start">Automation health</text>
+<text x="508" y="517" fill="white" font-size="23" text-anchor="start">Language mix</text>
+<circle cx="122" cy="632" r="72" fill="none" stroke="#414966" stroke-width="13" stroke-dasharray="452.39 453" transform="rotate(-90 122 632)"/>
+<circle cx="122" cy="632" r="72" fill="none" stroke="#70ead6" stroke-width="13" stroke-dasharray="368.70799327354257 453" transform="rotate(-90 122 632)"/>
+<text x="122" y="632" fill="white" font-size="26" text-anchor="middle">81.5%</text>
+<text x="122" y="656" fill="#bac3df" font-size="16" text-anchor="middle">success</text>
+<text x="228" y="580" fill="#bac3df" font-size="17" text-anchor="start">Passed</text>
+<text x="440" y="580" fill="white" font-size="18" text-anchor="end">2,181</text>
+<text x="228" y="616" fill="#bac3df" font-size="17" text-anchor="start">Failed</text>
+<text x="440" y="616" fill="white" font-size="18" text-anchor="end">495</text>
+<text x="228" y="652" fill="#bac3df" font-size="17" text-anchor="start">Cancelled</text>
+<text x="440" y="652" fill="white" font-size="18" text-anchor="end">6</text>
+<text x="228" y="688" fill="#bac3df" font-size="17" text-anchor="start">Skipped</text>
+<text x="440" y="688" fill="white" font-size="18" text-anchor="end">4</text>
+<text x="34" y="745" fill="#70ead6" font-size="17" text-anchor="start">2m 15s average  ·  latest 20 pass/fail runs</text>
+<text x="34" y="789" fill="white" font-size="18" text-anchor="start">Workflow starts by month</text>
+<rect x="36" y="891" width="26" height="2" rx="2" fill="#9187f6"/>
+<text x="49" y="880" fill="white" font-size="14" text-anchor="middle">0</text>
+<text x="49" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Mar</text>
+<rect x="79" y="891" width="26" height="2" rx="2" fill="#9187f6"/>
+<text x="92" y="880" fill="white" font-size="14" text-anchor="middle">0</text>
+<text x="92" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Apr</text>
+<rect x="122" y="891" width="26" height="2" rx="2" fill="#9187f6"/>
+<text x="135" y="880" fill="white" font-size="14" text-anchor="middle">0</text>
+<text x="135" y="919" fill="#bac3df" font-size="14" text-anchor="middle">May</text>
+<rect x="165" y="891" width="26" height="2" rx="2" fill="#9187f6"/>
+<text x="178" y="880" fill="white" font-size="14" text-anchor="middle">0</text>
+<text x="178" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Jun</text>
+<rect x="208" y="850.4063876651983" width="26" height="42.59361233480176" rx="2" fill="#9187f6"/>
+<text x="221" y="839.4063876651983" fill="white" font-size="14" text-anchor="middle">595</text>
+<text x="221" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Jul</text>
+<rect x="251" y="828.0" width="26" height="65.0" rx="2" fill="#9187f6"/>
+<text x="264" y="817.0" fill="white" font-size="14" text-anchor="middle">908</text>
+<text x="264" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Aug</text>
+<rect x="294" y="863.1486784140969" width="26" height="29.851321585903083" rx="2" fill="#9187f6"/>
+<text x="307" y="852.1486784140969" fill="white" font-size="14" text-anchor="middle">417</text>
+<text x="307" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Sep</text>
+<rect x="337" y="866.5848017621146" width="26" height="26.415198237885463" rx="2" fill="#9187f6"/>
+<text x="350" y="855.5848017621146" fill="white" font-size="14" text-anchor="middle">369</text>
+<text x="350" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Oct</text>
+<rect x="380" y="874.5308370044053" width="26" height="18.469162995594715" rx="2" fill="#9187f6"/>
+<text x="393" y="863.5308370044053" fill="white" font-size="14" text-anchor="middle">258</text>
+<text x="393" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Nov</text>
+<rect x="423" y="883.0495594713657" width="26" height="9.950440528634362" rx="2" fill="#9187f6"/>
+<text x="436" y="872.0495594713657" fill="white" font-size="14" text-anchor="middle">139</text>
+<text x="436" y="919" fill="#bac3df" font-size="14" text-anchor="middle">Dec</text>
+<text x="508" y="564" fill="#bac3df" font-size="17" text-anchor="start">JavaScript</text>
+<text x="923" y="564" fill="white" font-size="17" text-anchor="end">43.1%</text>
+<rect x="508" y="575" width="415" height="9" rx="6" fill="#303754"/>
+<rect x="508" y="575" width="179.03545469442992" height="9" rx="6" fill="url(#wave)"/>
+<text x="508" y="617" fill="#bac3df" font-size="17" text-anchor="start">TypeScript</text>
+<text x="923" y="617" fill="white" font-size="17" text-anchor="end">31.1%</text>
+<rect x="508" y="628" width="415" height="9" rx="6" fill="#303754"/>
+<rect x="508" y="628" width="129.07936109753513" height="9" rx="6" fill="url(#wave)"/>
+<text x="508" y="670" fill="#bac3df" font-size="17" text-anchor="start">HTML</text>
+<text x="923" y="670" fill="white" font-size="17" text-anchor="end">12.1%</text>
+<rect x="508" y="681" width="415" height="9" rx="6" fill="#303754"/>
+<rect x="508" y="681" width="50.32010191837015" height="9" rx="6" fill="url(#wave)"/>
+<text x="508" y="723" fill="#bac3df" font-size="17" text-anchor="start">CSS</text>
+<text x="923" y="723" fill="white" font-size="17" text-anchor="end">3.8%</text>
+<rect x="508" y="734" width="415" height="9" rx="6" fill="#303754"/>
+<rect x="508" y="734" width="15.572065389611419" height="9" rx="6" fill="url(#wave)"/>
+<text x="508" y="776" fill="#bac3df" font-size="17" text-anchor="start">Rust</text>
+<text x="923" y="776" fill="white" font-size="17" text-anchor="end">3.0%</text>
+<rect x="508" y="787" width="415" height="9" rx="6" fill="#303754"/>
+<rect x="508" y="787" width="12.411981751959868" height="9" rx="6" fill="url(#wave)"/>
+<text x="508" y="829" fill="#bac3df" font-size="17" text-anchor="start">Go</text>
+<text x="923" y="829" fill="white" font-size="17" text-anchor="end">2.7%</text>
+<rect x="508" y="840" width="415" height="9" rx="6" fill="#303754"/>
+<rect x="508" y="840" width="11.379946762933585" height="9" rx="6" fill="url(#wave)"/>
+<text x="508" y="882" fill="#bac3df" font-size="17" text-anchor="start">Other</text>
+<text x="923" y="882" fill="white" font-size="17" text-anchor="end">4.1%</text>
+<rect x="508" y="893" width="415" height="9" rx="6" fill="#303754"/>
+<rect x="508" y="893" width="17.201088385159938" height="9" rx="6" fill="url(#wave)"/>
+<text x="508" y="919" fill="#bac3df" font-size="16" text-anchor="start">Share of code bytes across 27 repositories</text></svg>
